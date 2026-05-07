@@ -10,7 +10,6 @@ class Zona extends Model
     use HasFactory;
 
     protected $table = 'zonas';
-S
     protected $fillable = [
         'negocio_id',
         'nombre',
