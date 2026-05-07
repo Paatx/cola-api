@@ -56,6 +56,14 @@ class DemoSeeder extends Seeder
             'tiempo_espera_estimado' => 25,
         ]);
 
+       \App\Models\User::create([
+    'name' => 'Lucia Castro',
+    'email' => 'admin@cola.test',
+    'password' => bcrypt('password123'),
+    'negocio_id' => $negocio->id,
+    'rol' => 'admin',
+]); 
+
         $this->command->info('Demo creada: 1 negocio, 2 zonas, 2 entradas en cola');
     }
 }
